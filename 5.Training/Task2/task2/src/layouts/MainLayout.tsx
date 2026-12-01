@@ -7,6 +7,7 @@ const {Header, Content, Footer} = Layout;
 const menuItems: MenuProps["items"] = [
   {key: "/", label: "Головна"},
   {key: "/about", label: "Про сайт"},
+  {key: "/register", label: "Реєстрація", style: {marginLeft: "auto"}},
 ];
 
 const MainLayout = () => {
